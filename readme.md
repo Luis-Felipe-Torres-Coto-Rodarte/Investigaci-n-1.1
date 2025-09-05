@@ -66,5 +66,5 @@
 - La grabación puede ser revisada en línea de manera interactiva.  
 - La rúbrica de evaluación se encuentra disponible en el material del curso.  
 
-## Problema del alumno
+## Errores
 La razon por la que el video es extenso es porque la consola quedo trabada en el asciiquarium y no queria reiniar la grabacion ya que no se verian las instalaciones en una regrabacion. Gracias por su atencion
